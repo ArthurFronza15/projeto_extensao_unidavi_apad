@@ -36,10 +36,10 @@ try {
             <?php endif; ?>
         </div>
         <div class="capaContent">
-            <a href="../visitante/index.php"><img id="logo" src="imagens/apad logo.png" alt="APAD"></a>
+            <a href="../pagina_inicial_visitante/index.php"><img id="logo" src="imagens/apad logo.png" alt="APAD"></a>
             <h1>Animais para adoção</h1>
             <p>Conheça quem está esperando por um lar</p>
-            <a class="voltar" href="../visitante/index.php">Voltar ao início</a>
+            <a class="voltar" href="../pagina_inicial_visitante/index.php">Voltar ao início</a>
         </div>
     </header>
 
@@ -128,7 +128,7 @@ try {
 
     <footer class="footer">
         <div class="upperBarContent">
-            <a href="../visitante/index.php"><img id="LogoApad" src="imagens/apad logo.png" alt="APAD"></a>
+            <a href="../pagina_inicial_visitante/index.php"><img id="LogoApad" src="imagens/apad logo.png" alt="APAD"></a>
             <h1>APAD - Associação Protetora dos Animais Desamparados</h1>
             <div id="icons">
                 <a href="https://www.facebook.com/apadrsl" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook fa-2xl" style="color: #972849;"></i></a>

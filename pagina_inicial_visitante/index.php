@@ -130,7 +130,7 @@
                         <li>⚠️ Ter residência totalmente cercada, para evitar fugas</li>
                         <br>Adotar é uma decisão que envolve amor e responsabilidade!
                     </ul>
-                    <a href="../funcionario/consulta.php" id="maisBichos">Conheça mais bichinhos!</a>
+                    <a href="../pagina_inicial_funcionario/consulta.php" id="maisBichos">Conheça mais bichinhos!</a>
                 </div>
             </div>
             <div class="conteudo3" id="ajudar">
