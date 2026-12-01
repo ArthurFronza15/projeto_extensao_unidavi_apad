@@ -11,6 +11,15 @@
 </head>
 
 <body>
+    <nav class="navbar" id="navbar" aria-label="Navegação principal">
+        <a href="#topo" class="navLogo"><img src="imagens/apad logo.png" alt="APAD - início"></a>
+        <div class="navLinks">
+            <a href="#quemSomos">Quem somos</a>
+            <a href="#adocao">Adote</a>
+            <a href="#ajudar">Como ajudar</a>
+            <a href="../pagina_inicial_funcionario/consulta.php" class="navDestaque">Ver todos os animais</a>
+        </div>
+    </nav>
     <div class="container">
         <div class="capa" id="topo">
             <div class="hide">
@@ -29,7 +38,7 @@
             </div>
         </div>
         <div class="corpo">
-            <div class="conteudo1">
+            <div class="conteudo1" id="quemSomos">
                 <div class="conteudo1_paragrafos">
                     <h1>Quem Somos?</h1>
                     <div class="hide">
@@ -59,7 +68,7 @@
                     </div>
                 </div>
             </div>
-            <div class="conteudo2">
+            <div class="conteudo2" id="adocao">
                 <div class="conteudo-carrossel">
                     <div class="carrossel">
                         <button class="c-btn prev">&#10094;</button>
@@ -121,10 +130,10 @@
                         <li>⚠️ Ter residência totalmente cercada, para evitar fugas</li>
                         <br>Adotar é uma decisão que envolve amor e responsabilidade!
                     </ul>
-                    <a href="https://www.instagram.com/apadrsl/" target="_blank" id="maisBichos">Conheça mais bichinhos!</a>
+                    <a href="../funcionario/consulta.php" id="maisBichos">Conheça mais bichinhos!</a>
                 </div>
             </div>
-            <div class="conteudo3">
+            <div class="conteudo3" id="ajudar">
                 <h2>A APAD e CELESC firmam convênio para que todos, pessoas e empresas, possam ajudar a entidade através de um valor descontado na conta de energia.</h2>
                 <div class="hide">
                     <div class="conteudo3-texto">

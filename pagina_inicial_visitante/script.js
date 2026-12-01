@@ -13,6 +13,13 @@ document.addEventListener("DOMContentLoaded", () => {
     const elements = document.querySelectorAll('.hide');
     elements.forEach((element) => myObserver.observe(element));
 
+    // Barra de navegação: aparece só depois que a imagem inicial sai da tela
+    const navbar = document.getElementById("navbar");
+    const capa = document.querySelector(".capa");
+    new IntersectionObserver(([entrada]) => {
+        navbar.classList.toggle("visivel", !entrada.isIntersecting);
+    }).observe(capa);
+
 
     const btnSaibaMais = document.getElementById("saibaMais");
     const corpo = document.querySelector(".corpo");

@@ -126,7 +126,7 @@ html {
 .conteudo1 {
     margin: 50px 0px 50px 0px;
     display: grid;
-    height: 100vh;
+    min-height: 100vh;
     justify-content: center;
     flex-direction: column;
     text-align: center;
@@ -172,7 +172,7 @@ html {
 
 .conteudo-carrossel {
     display: flex;
-    height: 80vh;
+    min-height: 80vh;
 }
 
 .carrossel {
@@ -188,7 +188,7 @@ html {
 
 .c-slides {
     position: relative;
-    display: flex;
+    display: grid;
     justify-content: center;
     text-align: center;
 }
@@ -201,7 +201,7 @@ html {
     transition: opacity .5s ease-in-out;
     justify-content: center;
     gap: 150px;
-    position: absolute;
+    grid-area: 1 / 1;
 }
 
 .c-slide p {
@@ -384,4 +384,92 @@ html {
     color: white;
     cursor: pointer;
     transition: 0.3s;
+}
+
+
+/* Barra de navegação (aparece depois da capa) */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 6px 28px;
+    background: white;
+    border-bottom: 3px solid rgb(151, 40, 73);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, .15);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    transition: transform .35s ease, visibility .35s;
+}
+
+.navbar:not(.visivel) {
+    transform: translateY(-100%);
+    visibility: hidden;
+}
+
+.navLogo img {
+    display: block;
+    height: 48px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.navLogo img:hover {
+    transform: scale(1.12);
+}
+
+.navLinks {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.navLinks a {
+    color: rgb(151, 40, 73);
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.navLinks a:hover {
+    background-color: rgb(151, 40, 73);
+    color: white;
+}
+
+.navLinks .navDestaque {
+    border-color: rgb(151, 40, 73);
+    margin-left: 8px;
+}
+
+.navbar a:focus-visible {
+    outline: 3px solid #f6b92b;
+    outline-offset: 2px;
+}
+
+.conteudo1,
+.conteudo2,
+.conteudo3 {
+    scroll-margin-top: 70px;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        padding: 6px 14px;
+    }
+
+    .navLinks a:not(.navDestaque) {
+        display: none;
+    }
+
+    .navLinks .navDestaque {
+        margin-left: 0;
+        font-size: 16px;
+    }
 }
